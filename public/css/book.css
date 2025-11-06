@@ -1,0 +1,303 @@
+@font-face {
+    font-family: 'GardenSans';
+    src: url('font/Garden Sans.ttf') format('truetype');
+    font-family: 'Judul';
+    src: url('font/AgenorNeue-Regular.otf');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'GardenSans';
+    src: url('font/Garden Sans.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+*{
+    margin:0;
+}
+
+body{
+    background-color: #FF714B;;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    font-family:GardenSans;
+    color: white;
+    font-size: 55px;
+    stroke: black 1px;
+    margin-left: 10px
+    ;
+}
+h1:hover{
+    color: #8960db;
+    text-decoration: none;
+    -webkit-text-stroke: rgb(255, 255, 255) 1px;
+    stroke: rgb(0, 0, 0) 4px;
+    font-size: 60px;
+    cursor: pointer;
+}
+.add_book{
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    width: 150px;
+    border-color: rgb(0, 0, 0);
+    height: 50px;
+    margin-top: 5px;
+    padding: 3px;
+    text-decoration: none;
+}
+button.add_book:hover{
+    background-color: #08CB00;
+    text-decoration: none;
+    color: white;
+}
+#delete_book{
+   margin-top: 20px;
+}
+#delete_book:hover{
+   margin-top: 20px;
+}
+button#delete_book:hover{
+    background-color: #FF0000;
+    text-decoration: none;
+    color: white;
+}
+.container{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    width: 50rem;
+    height:fit-content;
+    margin: 50px;
+}
+
+header{
+    padding:40px;
+    text-align: center;
+}
+
+li{
+    list-style: none;
+    align-items: bottom;
+    justify-content: center;
+}
+
+.card{
+    display:block;
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    border: 3.5px solid black;
+    border-radius: 30px;
+    margin: 15px;
+    text-align: center;
+    position: relative;
+    padding: 3px;
+}
+.card:hover{
+    box-shadow: 10px 10px 5px rgb(154, 154, 154);
+    cursor: pointer;
+    background-color: rgb(255, 255, 255);
+}
+.bottom{
+    position: absolute;
+    top: 50%;
+    width: 100%;
+}
+
+.judul{
+    font-family: judul;
+    font-style: bold 2px;
+    text-decoration: none;
+    color: black;
+
+}
+
+.judul:hover{
+    font-weight: 900;
+}
+.feature{
+    display: flex;
+    background-color:#C71E64;
+    padding: 10px;
+    border-top-left-radius: 30px;
+    justify-content: space-between;
+    text-decoration: none;
+    border-top: solid white 8px;
+    box-shadow: 10px 10px 5px rgb(77, 77, 77);
+    border-left: solid white;
+    border-right: solid white;
+}
+
+.content{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: #8960db;
+    border: white solid;
+    border-top: none;
+     border-bottom-right-radius: 30px;  
+     box-shadow: 10px 10px 5px rgb(77, 77, 77);
+}
+
+.author{
+    text-align: bottom;
+}
+.top{
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    padding: 10px;
+}
+
+.edit_button{
+    display: flex;
+    background-color: wheat;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    height:fit-content;
+    width: fit-content;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 3px;
+    justify-content: center;
+    text-align: center;
+    }
+.edit_button img{
+    height: 35px;
+    width: auto;
+}
+
+.edit_button img:hover{
+    animation-fill-mode: 2s;
+     content: url("/images/edithover.png");
+    height: 35px;
+    width: auto;
+}
+.edit_button:hover{
+    background-color: rgb(234, 204, 147);
+    text-decoration: none;
+}
+
+a{
+    width: fit-content;
+    height: fit-content;
+}
+
+/* Add Section Style */
+
+h2{
+    font-family: GardenSans;
+    text-align: center;
+    font-weight: bold;
+    color: rgb(30, 30, 30);
+    margin:10px;
+    font-size: 40px;
+}
+
+.cover
+{
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+}
+
+.label{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #343434;
+    
+}
+
+.input_text{
+    width: 100%;
+    height: 35px;
+    border-radius: 5px;
+    border: 1.5px solid rgb(255, 255, 255);
+    margin-bottom: 20px;
+    background-color: rgb(236, 236, 236);
+    padding: 3px;
+}
+
+.covertop{
+    height: 100%;
+    width: 100%;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+input.add_book:hover{ background-color: #08CB00;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;    
+}
+
+#back_button{
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    width: 150px;
+    border-color: rgb(0, 0, 0);
+    height: 50px;
+    margin-top: 5px;
+    margin-left: 20px;
+    padding: 3px;
+    text-decoration: none;
+    
+}
+#back_button a{
+    text-decoration: none;
+    color: black;
+    
+}
+#back_button:hover{
+    background-color: #FF714B;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
+.alert{
+  position:relative;
+  padding:12px 44px 12px 16px;
+  border-radius:8px;
+  margin-bottom:16px;
+  box-shadow:var(--shadow);
+  font-size:14px;
+}
+.alert-success{ background: #e9f9f0; color: #0f5132; border:1px solid rgba(25,135,84,0.12);}
+.alert-danger{ background:#fff0f0; color:#74221f; border:1px solid rgba(220,53,69,0.12);}
+.btn-close{
+  position:absolute;
+  right:10px;
+  top:8px;
+  width:28px;
+  height:28px;
+  border-radius:6px;
+  border:none;
+  background:transparent;
+  cursor:pointer;
+}
+.btn-close:before{
+  content:"\00d7";
+  display:inline-block;
+  font-weight:600;
+  font-size:16px;
+  color:rgba(0,0,0,0.45);
+}

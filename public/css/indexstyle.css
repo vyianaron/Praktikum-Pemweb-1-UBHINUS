@@ -1,0 +1,65 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    background-color: rgb(243, 220, 185);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.blog{
+    display: flex;
+}
+article{
+    background-color: white;
+    border: black solid 5px;
+    width: 400px;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 10%;
+    text-align: center;
+}
+
+.container{
+    background-color: white;
+    border: black solid 5px;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 2%;
+    text-align: left;
+}
+
+button{
+    border: 2px solid rgb(222, 222, 222);
+    padding: 10px;
+    background-color: rgb(220, 255, 94);
+    border-radius: 10%;
+    width: 80px;
+    text-decoration: none;
+    }
+.back{
+      text-decoration: none;
+      color: rgb(0, 0, 0);
+      text-decoration-style: solid;
+}
+
+h2{
+    text-size-adjust: 16px;
+}
+
+
+article h1{
+    justify-content: center;
+    align-items: center;
+}
+
+.header{
+    text-align: center;
+    background-color: rgb(241, 232, 221);
+    border-bottom: 0.2px black solid;
+    height: 50px;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+

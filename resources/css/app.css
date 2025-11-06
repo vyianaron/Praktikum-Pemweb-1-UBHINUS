@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+body{
+    background-color: rgb(243, 220, 185);
+    font-family:inherit;
+}
